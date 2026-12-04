@@ -58,6 +58,18 @@ class EventosController extends Controller
         	\Storage::disk('local')->put($img, \File::get($file));
 			}
 		$emp->patro4=$img;
+			if(!empty($request->file('patro5'))){
+			$file = $request->file('patro5');
+			$img = $file->getClientOriginalName();		
+        	\Storage::disk('local')->put($img, \File::get($file));
+			}
+		$emp->patro5=$img;
+			if(!empty($request->file('patro6'))){
+			$file = $request->file('patro6');
+			$img = $file->getClientOriginalName();		
+        	\Storage::disk('local')->put($img, \File::get($file));
+			}
+		$emp->patro6=$img;
 		$emp->save();
 
 	    return Redirect::to('eventos');
@@ -98,6 +110,18 @@ class EventosController extends Controller
         	\Storage::disk('local')->put($img, \File::get($file));
 			}
 		$emp->patro4=$img;
+			if(!empty($request->file('patro5'))){
+			$file = $request->file('patro5');
+			$img = $file->getClientOriginalName();		
+        	\Storage::disk('local')->put($img, \File::get($file));
+			}
+		$emp->patro5=$img;
+			if(!empty($request->file('patro6'))){
+			$file = $request->file('patro6');
+			$img = $file->getClientOriginalName();		
+        	\Storage::disk('local')->put($img, \File::get($file));
+			}
+		$emp->patro6=$img;
     $emp->update();
     return Redirect::to('eventos');
     }

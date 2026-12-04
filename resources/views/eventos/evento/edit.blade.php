@@ -31,27 +31,39 @@
                 </select>
             </div>
     </div>	
-	     <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3">	
+	<div class="col-lg-2 col-md-2 col-sm-4 col-xs-6">	
                 <div class="form-group">
             			<label for="imagen">Patrocinador 1: <img src="{{ asset('/img/empleados/'.$data->patro1)}}" height="150px" width="150px" > </label>
             			<input type="file" name="patro1" >
             		</div>
     </div>
-	     <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3">	
+	<div class="col-lg-2 col-md-2 col-sm-4 col-xs-6">	
                 <div class="form-group">
             			<label for="imagen">Patrocinador 2: <img src="{{ asset('/img/empleados/'.$data->patro2)}}" height="150px" width="150px" > </label>
             			<input type="file" name="patro2" >
             		</div>
     </div>
-	     <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3">	
+	<div class="col-lg-2 col-md-2 col-sm-4 col-xs-6">	
                 <div class="form-group">
             			<label for="imagen">Patrocinador 3: <img src="{{ asset('/img/empleados/'.$data->patro3)}}" height="150px" width="150px" > </label>
             			<input type="file" name="patro3" >
             		</div>
     </div>
-		     <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3">	
+	<div class="col-lg-2 col-md-2 col-sm-4 col-xs-6">		
                 <div class="form-group">
             			<label for="imagen">Patrocinador 4: <img src="{{ asset('/img/empleados/'.$data->patro4)}}" height="150px" width="150px" > </label>
+            			<input type="file" name="patro4" >
+            		</div>
+    </div>
+<div class="col-lg-2 col-md-2 col-sm-4 col-xs-6">	
+                <div class="form-group">
+            			<label for="imagen">Patrocinador 5: <img src="{{ asset('/img/empleados/'.$data->patro5)}}" height="150px" width="150px" > </label>
+            			<input type="file" name="patro4" >
+            		</div>
+    </div>
+		<div class="col-lg-2 col-md-2 col-sm-4 col-xs-6">	
+                <div class="form-group">
+            			<label for="imagen">Patrocinador 6: <img src="{{ asset('/img/empleados/'.$data->patro6)}}" height="150px" width="150px" > </label>
             			<input type="file" name="patro4" >
             		</div>
     </div>

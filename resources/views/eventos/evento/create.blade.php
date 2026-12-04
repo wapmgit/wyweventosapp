@@ -23,28 +23,40 @@
             	<input type="date" name="inicio" class="form-control" value="{{old('inicio')}}" >
             </div>
     </div>   
-    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
                 <div class="form-group">
             			<label for="imagen">Patrocinador 1: </label>
             			<input type="file" name="patro1" >
             		</div>
     </div>
-	    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+	     <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
                 <div class="form-group">
             			<label for="imagen">Patrocinador 2: </label>
             			<input type="file" name="patro2" >
             		</div>
     </div>
-	    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+	    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
                 <div class="form-group">
             			<label for="imagen">Patrocinador 3: </label>
             			<input type="file" name="patro3" >
             		</div>
     </div>
-	    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+	     <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
                 <div class="form-group">
             			<label for="imagen">Patrocinador 4: </label>
             			<input type="file" name="patro4" >
+            		</div>
+    </div>
+		  <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                <div class="form-group">
+            			<label for="imagen">Patrocinador 5: </label>
+            			<input type="file" name="patro5" >
+            		</div>
+    </div>
+		    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                <div class="form-group">
+            			<label for="imagen">Patrocinador 6: </label>
+            			<input type="file" name="patro6" >
             		</div>
     </div>
     <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
