@@ -281,7 +281,7 @@
                             </h6>
                             <div class="row">
                                 @if(!empty($evento->patro1))
-                                    <div class="col-lg-3 col-md-3 col-sm-6 col-6 mb-3">
+                                    <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro1) }}" alt="Patrocinador 1">
                                         </div>
@@ -289,7 +289,7 @@
                                 @endif
 
                                 @if(!empty($evento->patro2))
-                                    <div class="col-lg-3 col-md-3 col-sm-6 col-6 mb-3">
+                                     <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro2) }}" alt="Patrocinador 2">
                                         </div>
@@ -297,7 +297,7 @@
                                 @endif
 
                                 @if(!empty($evento->patro3))
-                                    <div class="col-lg-3 col-md-3 col-sm-6 col-6 mb-3">
+                                    <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro3) }}" alt="Patrocinador 3">
                                         </div>
@@ -305,9 +305,24 @@
                                 @endif
 
                                 @if(!empty($evento->patro4))
-                                    <div class="col-lg-3 col-md-3 col-sm-6 col-6 mb-3">
+                                     <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro4) }}" alt="Patrocinador 4">
+                                        </div>
+                                    </div>
+                                @endif
+								
+                                @if(!empty($evento->patro5))
+                              <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                        <div class="sponsor-card">
+                                            <img src="{{ asset('/img/empleados/' . $evento->patro5) }}" alt="Patrocinador 5">
+                                        </div>
+                                    </div>
+                                @endif
+								 @if(!empty($evento->patro6))
+                            <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                        <div class="sponsor-card">
+                                            <img src="{{ asset('/img/empleados/' . $evento->patro6) }}" alt="Patrocinador 6">
                                         </div>
                                     </div>
                                 @endif
