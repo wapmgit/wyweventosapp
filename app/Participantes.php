@@ -19,6 +19,7 @@ class Participantes extends Model
     	'direccion',
     	'f_nacimiento',
     	'idestado',
+    	'sexo',
     	'idmunicipio',
     	'idparroquia',
     ];

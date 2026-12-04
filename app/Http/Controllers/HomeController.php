@@ -24,6 +24,7 @@ class HomeController extends Controller
 	}
 		public function store(request $request)
 	{
+		
 		$participantId = $request->input('participant_id');
 		
 		$resultado = DB::transaction(function () use ($request, $participantId) {

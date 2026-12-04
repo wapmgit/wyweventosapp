@@ -160,29 +160,29 @@
             }
 
             /* Patrocinadores compactos en una fila de 4 al imprimir */
-            hr.my-4 {
+			hr.my-4 {
                 margin-top: 8px !important;
                 margin-bottom: 8px !important;
             }
 
-            .col-lg-3, .col-md-3, .col-sm-6, .col-6 {
-                width: 25% !important;
-                flex: 0 0 25% !important;
-                max-width: 25% !important;
+            .sponsor-col-print {
+                width: 33.333% !important;
+                flex: 0 0 33.333% !important;
+                max-width: 33.333% !important;
                 padding-left: 5px !important;
                 padding-right: 5px !important;
-                margin-bottom: 4px !important;
+                margin-bottom: 6px !important;
                 break-inside: avoid !important;
                 page-break-inside: avoid !important;
             }
 
             .sponsor-card {
-                height: 75px !important;
+                height: 70px !important;
                 padding: 4px !important;
             }
 
             .sponsor-card img {
-                max-height: 62px !important;
+                max-height: 58px !important;
             }
         }
     </style>
@@ -210,7 +210,7 @@
                 <div class="card shadow-sm border-0" style="border-top: 4px solid #FFC107 !important;">
                     <div class="card-header bg-white py-3 d-flex flex-wrap align-items-center justify-content-between">
                         <h4 class="m-0 font-weight-bold" style="color: #006837;">
-                            <i class="fas fa-check-circle mr-2" style="color: #FFC107;"></i>Participante Registrado
+                            <i class="fas fa-check-circle mr-2" style="color: #FFC107;"></i>Participante Registrado #{{$data ->idparticipante}}
                         </h4>
                         <span class="badge px-3 py-2 mt-2 mt-sm-0" style="background-color: #006837; color: #ffffff;">
                             Inscripción Confirmada
@@ -274,14 +274,14 @@
                         </div>
 
                         <!-- Patrocinadores -->
-                        @if(!empty($evento->patro1) || !empty($evento->patro2) || !empty($evento->patro3) || !empty($evento->patro4))
+   @if(!empty($evento->patro1) || !empty($evento->patro2) || !empty($evento->patro3) || !empty($evento->patro4) || !empty($evento->patro5) || !empty($evento->patro6))
                             <hr class="my-4">
                             <h6 class="font-weight-bold text-dark mb-3">
                                 <i class="fas fa-handshake mr-1" style="color: #006837;"></i> Patrocinadores del Evento
                             </h6>
                             <div class="row">
                                 @if(!empty($evento->patro1))
-                                    <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                    <div class="col-4 col-md-4 col-sm-4 sponsor-col-print mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro1) }}" alt="Patrocinador 1">
                                         </div>
@@ -289,7 +289,7 @@
                                 @endif
 
                                 @if(!empty($evento->patro2))
-                                     <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                    <div class="col-4 col-md-4 col-sm-4 sponsor-col-print mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro2) }}" alt="Patrocinador 2">
                                         </div>
@@ -297,7 +297,7 @@
                                 @endif
 
                                 @if(!empty($evento->patro3))
-                                    <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                    <div class="col-4 col-md-4 col-sm-4 sponsor-col-print mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro3) }}" alt="Patrocinador 3">
                                         </div>
@@ -305,22 +305,23 @@
                                 @endif
 
                                 @if(!empty($evento->patro4))
-                                     <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                    <div class="col-4 col-md-4 col-sm-4 sponsor-col-print mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro4) }}" alt="Patrocinador 4">
                                         </div>
                                     </div>
                                 @endif
-								
+
                                 @if(!empty($evento->patro5))
-                              <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+                                    <div class="col-4 col-md-4 col-sm-4 sponsor-col-print mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro5) }}" alt="Patrocinador 5">
                                         </div>
                                     </div>
                                 @endif
-								 @if(!empty($evento->patro6))
-                            <div class="col-lg-4 col-md-4 col-sm-6 col-6 mb-3">
+
+                                @if(!empty($evento->patro6))
+                                    <div class="col-4 col-md-4 col-sm-4 sponsor-col-print mb-3">
                                         <div class="sponsor-card">
                                             <img src="{{ asset('/img/empleados/' . $evento->patro6) }}" alt="Patrocinador 6">
                                         </div>
@@ -328,7 +329,6 @@
                                 @endif
                             </div>
                         @endif
-
                         <!-- Acciones -->
                         <div class="mt-4 pt-3 border-top d-flex flex-wrap justify-content-end no-print">
                             <button type="button" onclick="window.print()" class="btn btn-secondary mr-2 mb-2 px-4">
