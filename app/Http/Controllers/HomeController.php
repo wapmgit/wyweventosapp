@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\Redirect;
 use eventosys\Participantes;
 use eventosys\event_Participantes;
 use eventosys\Eventos;
+use Carbon\Carbon;
 use DB;
 
 class HomeController extends Controller
@@ -51,9 +52,11 @@ class HomeController extends Controller
 			}	
 	$evento=Eventos::where('estatus','=',0)
 	->first();
+	 $mytime=Carbon::now('America/Caracas');
 	$act= new event_Participantes;
 	$act->idevento=$evento->idevento;
 	$act->idparticipante=$participante->idparticipante;
+	$act->fecharegistro= $mytime->toDateTimeString();
 	$act->presente=1;
 	$act->save();
 	

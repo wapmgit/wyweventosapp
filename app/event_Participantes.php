@@ -15,7 +15,8 @@ class event_Participantes extends Model
     protected $fillable =[
     	'idevento',
     	'idparticipante',
-    	'presente'
+    	'presente',
+    	'fecharegistro'
 		
     ];
 
