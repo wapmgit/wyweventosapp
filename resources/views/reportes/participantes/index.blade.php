@@ -29,7 +29,7 @@
 					<td>{{ $cat->cedula}}</td>
 					<td>{{ $cat->telefono}}</td>
 					<td><?php echo date("d-m-Y",strtotime($cat->f_nacimiento)); ?></td>
-					<td>{{$cat->edad}}</td>
+					<td><?php echo $edad_diff->format('%y'); ?></td>
 					<td>{{$cat->sexo}}</td>
 					<td>{{ $cat->direccion}}</td>
 					<td><?php echo date("d-m-Y",strtotime($cat->fecharegistro)); ?></td>
