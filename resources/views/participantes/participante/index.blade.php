@@ -18,7 +18,7 @@
 				<thead class="bg-primary text-white">				
 					<th>Nombre</th>
 					<th>Cedula</th>
-					<th>Edad</th>
+					<th>Nacimiento</th>
 					<th>Telefono</th>
 					<th>Direccion</th>
 					<th>Opciones</th> 
