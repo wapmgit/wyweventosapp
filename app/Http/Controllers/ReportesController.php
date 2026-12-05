@@ -43,7 +43,7 @@ class ReportesController extends Controller
 			$evento=Eventos::where('estatus','=',0)
 			->first();
         $lista=Participantes::join('evento_participante as ep', 'ep.idparticipante','=','participantes.idparticipante')
-        ->select('participantes.*',DB::raw('period_diff( date_format( curdate( ) , "%y%m" ) , date_format( participantes.f_nacimiento, "%y%m" ) ) AS edad'))
+        ->select('participantes.*','ep.fecharegistro',DB::raw('period_diff( date_format( curdate( ) , "%y%m" ) , date_format( participantes.f_nacimiento, "%y%m" ) ) AS edad'))
         ->where('ep.idevento',$evento->idevento)
 		->orderby('nombres','desc')
 		->get();

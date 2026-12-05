@@ -16,7 +16,7 @@
 					<th>Edad </th>
 					<th>sexo</th>
 					<th>Direccion</th>
-					<th>Fecha Ingreso</th> 
+					<th>Fecha Registro</th> 
 				</thead>
 				<tbody><?php $acum=0; $fnacimiento="";?>
                @foreach ($lista as $cat) <?php $acum++; 
@@ -32,7 +32,7 @@
 					<td>{{$cat->edad}}</td>
 					<td>{{$cat->sexo}}</td>
 					<td>{{ $cat->direccion}}</td>
-					<td><?php echo date("d-m-Y",strtotime($cat->fechaingreso)); ?></td>
+					<td><?php echo date("d-m-Y",strtotime($cat->fecharegistro)); ?></td>
 				</tr>
 				@endforeach
 				</tbody>
