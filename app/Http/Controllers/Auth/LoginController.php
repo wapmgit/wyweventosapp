@@ -25,7 +25,7 @@ class LoginController extends Controller
      *
      * @var string
      */
-    protected $redirectTo = 'empresas';
+    protected $redirectTo = 'participantes';
 
     /**
      * Create a new controller instance.

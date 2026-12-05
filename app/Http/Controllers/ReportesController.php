@@ -5,6 +5,8 @@ use eventosys\Nomina;
 use eventosys\Planillas;
 use eventosys\Empleados;
 use eventosys\deposito;
+use eventosys\Eventos;
+use eventosys\Participantes;
 
 use Illuminate\Http\Request;
 use nomina\Http\Requests;
@@ -37,12 +39,16 @@ class ReportesController extends Controller
 		return view('reportes.nomina.index',["nomina"=>$nomina,"searchText2"=>$query2,"searchText"=>$query]);
 
 	}
-    public function listaempleado(){
-        $empleados=Empleados::join('cargos', 'cargos.idcargo','=','empleados.idcargo')
-        ->select('empleados.*','cargos.nombre as cargo',DB::raw('period_diff( date_format( curdate( ) , "%y%m" ) , date_format( empleados.fnacimiento, "%y%m" ) ) AS edad'))
-        ->get();
-       // dd($empleados);
-            return view('reportes.empleados.index',["empleados"=>$empleados]);
+    public function listaparticipantes(){
+			$evento=Eventos::where('estatus','=',0)
+			->first();
+        $lista=Participantes::join('evento_participante as ep', 'ep.idparticipante','=','participantes.idparticipante')
+        ->select('participantes.*',DB::raw('period_diff( date_format( curdate( ) , "%y%m" ) , date_format( participantes.f_nacimiento, "%y%m" ) ) AS edad'))
+        ->where('ep.idevento',$evento->idevento)
+		->orderby('nombres','desc')
+		->get();
+      // dd($lista);
+            return view('reportes.participantes.index',["lista"=>$lista]);
     }
 
 }

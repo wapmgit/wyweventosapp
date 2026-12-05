@@ -126,7 +126,7 @@
                     data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
                         <h6 class="collapse-header">Participantes</h6>
-                        <a class="collapse-item" href="{{route('reportempleado')}}">Participantes</a>
+                        <a class="collapse-item" href="{{route('reportparticipantes')}}">Participantes</a>
                     </div>               
                     <div class="bg-white py-2 collapse-inner rounded">
                     <h6 class="collapse-header">Otros</h6>
