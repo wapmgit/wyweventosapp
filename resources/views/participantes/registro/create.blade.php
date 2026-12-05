@@ -144,6 +144,16 @@
 
     <script>
 	$(document).ready(function(){
+		$('#fecha_nacimiento').on('change blur', function () {
+    var fechaIngresada = $(this).val();
+    var hoy = new Date().toISOString().split('T')[0];
+
+    if (fechaIngresada && fechaIngresada > hoy) {
+        alert('La fecha de nacimiento no puede ser mayor a la fecha actual.');
+        $(this).val('');
+        $(this).focus();
+    }
+});
 $("#cedula").on("change", function () {
     var cedulaVal = $.trim($(this).val());
     if (!cedulaVal) {
