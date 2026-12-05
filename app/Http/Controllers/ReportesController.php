@@ -53,7 +53,7 @@ class ReportesController extends Controller
     }
     public function reportevento(){
 $evento = DB::table('eventos as e')
-    ->leftJoin('evento_Participante as p', 'e.idevento', '=', 'p.idevento')
+    ->leftJoin('evento_participante as p', 'e.idevento', '=', 'p.idevento')
     ->select('e.*', DB::raw('COUNT(p.idparticipante) as total_participantes'))
     ->groupBy('e.idevento')
     ->get();
