@@ -46,7 +46,8 @@ class ReportesController extends Controller
         $lista=Participantes::join('evento_participante as ep', 'ep.idparticipante','=','participantes.idparticipante')
         ->select('participantes.*','ep.fecharegistro',DB::raw('period_diff( date_format( curdate( ) , "%y%m" ) , date_format( participantes.f_nacimiento, "%y%m" ) ) AS edad'))
         ->where('ep.idevento',$evento->idevento)
-		->orderby('nombres','desc')
+		->groupby('ep.idparticipante')
+		->orderby('nombres','asc')
 		->get();
       // dd($lista);
             return view('reportes.participantes.index',["lista"=>$lista]);
