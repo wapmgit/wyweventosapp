@@ -98,5 +98,6 @@ Route::get('reportenomina', 'ReportesController@index')->name('reportenomina');
 Route::get('reportempleado', 'ReportesController@listaempleado')->name('reportempleado');
 Route::get('reportparticipantes', 'ReportesController@listaparticipantes')->name('reportparticipantes');
 Route::get('reportedeposito', 'ReportesController@reportedeposito')->name('reportedeposito');
+Route::get('reportevento', 'ReportesController@reportevento')->name('reportevento');
 //Route::get('reporteprestamo', 'ReportesController@prestamo')->name('reporteprestamo');
 

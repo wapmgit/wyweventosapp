@@ -56,7 +56,7 @@
 		var originalcontenido = document.body.innerHTML;
 		document.body.innerHTML =printcontenido;
 	  	window.print();
-	  	window.location="{{route('reportempleado')}}";
+	  	window.location="{{route('reportparticipantes')}}";
 	  	document.body.innerHTML=originalcontenido;
   }
 </script>

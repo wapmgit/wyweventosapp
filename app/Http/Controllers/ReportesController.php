@@ -7,6 +7,7 @@ use eventosys\Empleados;
 use eventosys\deposito;
 use eventosys\Eventos;
 use eventosys\Participantes;
+use eventosys\event_Participantes;
 
 use Illuminate\Http\Request;
 use nomina\Http\Requests;
@@ -50,5 +51,13 @@ class ReportesController extends Controller
       // dd($lista);
             return view('reportes.participantes.index',["lista"=>$lista]);
     }
-
+    public function reportevento(){
+$evento = DB::table('eventos as e')
+    ->leftJoin('evento_Participante as p', 'e.idevento', '=', 'p.idevento')
+    ->select('e.*', DB::raw('COUNT(p.idparticipante) as total_participantes'))
+    ->groupBy('e.idevento')
+    ->get();
+      // dd($evento);
+            return view('reportes.eventos.index',["evento"=>$evento]);
+    }
 }
